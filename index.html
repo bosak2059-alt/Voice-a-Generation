@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice a Generation — Где слова находят своё время</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/style_ALFA/styleAlfa_5.css">
+    <style>
+        .cart-icon {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            color: #ffffff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-left: 20px;
+        }
+        
+        .cart-icon:hover {
+            color: #007bff;
+            transform: scale(1.1);
+        }
+        
+        .cart-icon i {
+            font-size: 24px;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: #ff4444;
+            color: white;
+            font-size: 12px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        
+        header nav {
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="/index.html">
+                <h1>
+                    <span>V</span><span>o</span><span>i</span><span>c</span><span>e</span>
+                    <span>a</span>
+                    <span>G</span><span>e</span><span>n</span><span>e</span><span>r</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span>
+                </h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/aboutAS.html">О нас</a></li>
+                    <li><a href="/newItems.html">Новые товары</a></li>
+                    <li><a href="/classikPlus.html">Классика+</a></li>
+                    <li><a href="/events.html">События</a></li>
+                </ul>
+            </nav>
+            <a href="/cart.html" class="cart-icon" title="Корзина">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Voice a Generation — Где слова находят своё время</h2>
+            <div class="intro-text">
+                <p>
+                    Добро пожаловать в «Voice a Generation» — пространство, где литература дышит современностью, но
+                    помнит свои корни.
+                    Мы собрали для вас книги, которые говорят на языке сегодняшнего дня:
+                    от смелых дебютов новых авторов до переосмысленных классиков,
+                    от экспериментальных жанров до вечных историй в новом прочтении.
+                </p>
+                <p>
+                    Здесь вы найдёте не просто книги — вы находите голоса, которые формируют эпоху.
+                    Независимая проза, актуальная поэзия,
+                    феминистская фантастика, климатический триллер,
+                    ретро-детективы с современным взглядом — всё это и многое другое ждёт вас на наших полках.
+                </p>
+                <p>
+                    «Voice a Generation» — не магазин, а диалог между поколениями, культурами и идеями.
+                    Приходите, чтобы услышать то, что говорит ваше время.
+                </p>
+            </div>
+        </section>
+
+        <section class="sectionTop5">
+            <h3>Топ 5 этой недели</h3>
+            <div class="books-grid">
+                <div class="bookCard" style="--i:1">
+                    <img src="/img/934762835.png" alt="Обложка книги 'Девятый'">
+                    <div class="book-title">Девятый</div>
+                    <div class="book-author">Сергей Лукьяненко</div>
+                    <div class="rating">★★★★★</div>
+                </div>
+                <div class="bookCard" style="--i:2">
+                    <img src="/img/kelebegin-tiranligi-65d899551795f.jpg" alt="Обложка книги 'Тирания бабочки'">
+                    <div class="book-title">Тирания бабочки</div>
+                    <div class="book-author">Франк Шетцинг</div>
+                    <div class="rating">★★★★★</div>
+                </div>
+                <div class="bookCard" style="--i:3">
+                    <img src="/img/prostranstvo-kniga-7-vosstanie-persepolisa-600x600.jpg"
+                        alt="Обложка книги 'Пространство. Книга 7'">
+                    <div class="book-title">Пространство. Книга 7</div>
+                    <div class="book-author">Джеймс С. А. Кори</div>
+                    <div class="rating">★★★★★</div>
+                </div>
+                <div class="bookCard" style="--i:4">
+                    <img src="/img/full_10298814.jpg" alt="Обложка книги 'Моё Пост-Имаго'">
+                    <div class="book-title">Моё Пост-Имаго</div>
+                    <div class="book-author">Владимир Торин</div>
+                    <div class="rating">★★★★★</div>
+                </div>
+                <div class="bookCard" style="--i:5">
+                    <img src="/img/6982009804.jpg" alt="Обложка книги 'Страж'">
+                    <div class="book-title">Страж</div>
+                    <div class="book-author">Юрий Корчевский</div>
+                    <div class="rating">★★★★★</div>
+                </div>
+            </div>
+        </section>
+        <!-- Каталог товаров с каруселью -->
+        <section class="catalog-section">
+            <h3>Наш каталог</h3>
+            <p class="catalog-intro">Исследуйте нашу коллекцию книг по категориям. Найдите именно то, что ищете.</p>
+
+            <div class="catalog-carousel">
+                <button class="carousel-btn prev" aria-label="Предыдущий слайд">←</button>
+
+                <div class="carousel-track">
+                    <!-- Слайд 1: Художественная литература -->
+                    <div class="carousel-slide">
+                        <h4 class="category-title">Художественная литература</h4>
+                        <div class="category-grid">
+                            <div class="catalog-item">
+                                <img src="/img/Тени прошлого.jpg" alt="Роман 'Тени прошлого'">
+                                <div class="item-info">
+                                    <h5>Тени прошлого</h5>
+                                    <p class="item-author">Анна Морозова</p>
+                                    <div class="item-price">1 590 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/Эхо тишины.jpg" alt="Роман 'Эхо тишины'">
+                                <div class="item-info">
+                                    <h5>Эхо тишины</h5>
+                                    <p class="item-author">Александра Волкова</p>
+                                    <div class="item-price">1 490 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/fiction-3.jpg" alt="Роман 'Созвездие надежд'">
+                                <div class="item-info">
+                                    <h5>Созвездие надежд</h5>
+                                    <p class="item-author">Мария Иванова</p>
+                                    <div class="item-price">1 290 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/fiction-4.jpg" alt="Роман 'Пределы реальности'">
+                                <div class="item-info">
+                                    <h5>Пределы реальности</h5>
+                                    <p class="item-author">Алексей Смирнов</p>
+                                    <div class="item-price">1 550 ₽</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 2: Нон-фикшн -->
+                    <div class="carousel-slide">
+                        <h4 class="category-title">Нон-фикшн</h4>
+                        <div class="category-grid">
+                            <div class="catalog-item">
+                                <img src="/img/nonfiction-1.jpg" alt="Книга 'Цифровая эмпатия'">
+                                <div class="item-info">
+                                    <h5>Цифровая эмпатия</h5>
+                                    <p class="item-author">Марк Рейнольдс</p>
+                                    <div class="item-price">1 750 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/Экология мышления.png" alt="Книга 'Экология мышления'">
+                                <div class="item-info">
+                                    <h5>Экология мышления</h5>
+                                    <p class="item-author">Виктория Петрова</p>
+                                    <div class="item-price">1 650 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/nonfiction-3.jpg" alt="Книга 'Осознанность в действии'">
+                                <div class="item-info">
+                                    <h5>Осознанность в действии</h5>
+                                    <p class="item-author">Дмитрий Козлов</p>
+                                    <div class="item-price">1 450 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/nonfiction-4.jpg" alt="Книга 'Будущее работы'">
+                                <div class="item-info">
+                                    <h5>Будущее работы</h5>
+                                    <p class="item-author">Елена Соколова</p>
+                                    <div class="item-price">1 850 ₽</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 3: Поэзия -->
+                    <div class="carousel-slide">
+                        <h4 class="category-title">Поэзия</h4>
+                        <div class="category-grid">
+                            <div class="catalog-item">
+                                <img src="/img/poetry-1.jpg" alt="Сборник 'Город в каплях дождя'">
+                                <div class="item-info">
+                                    <h5>Город в каплях дождя</h5>
+                                    <p class="item-author">Елена Соколова</p>
+                                    <div class="item-price">950 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/poetry-2.jpg" alt="Сборник 'Ритмы сердца'">
+                                <div class="item-info">
+                                    <h5>Ритмы сердца</h5>
+                                    <p class="item-author">Иван Петров</p>
+                                    <div class="item-price">890 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/poetry-3.jpg" alt="Сборник 'Свет в конце тоннеля'">
+                                <div class="item-info">
+                                    <h5>Свет в конце тоннеля</h5>
+                                    <p class="item-author">Екатерина Козлова</p>
+                                    <div class="item-price">1 150 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/poetry-4.jpg" alt="Сборник 'Время слов'">
+                                <div class="item-info">
+                                    <h5>Время слов</h5>
+                                    <p class="item-author">Сергей Новиков</p>
+                                    <div class="item-price">920 ₽</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 4: Фантастика -->
+                    <div class="carousel-slide">
+                        <h4 class="category-title">Фантастика</h4>
+                        <div class="category-grid">
+                            <div class="catalog-item">
+                                <img src="/img/scifi-1.jpg" alt="Роман 'Квантовый сад'">
+                                <div class="item-info">
+                                    <h5>Квантовый сад</h5>
+                                    <p class="item-author">Дмитрий Корнеев</p>
+                                    <div class="item-price">1 890 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/scifi-2.jpg" alt="Роман 'Последний код'">
+                                <div class="item-info">
+                                    <h5>Последний код</h5>
+                                    <p class="item-author">Артем Соколов</p>
+                                    <div class="item-price">1 790 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/Межзвёздный путь.jfif" alt="Роман 'Межзвёздный путь'">
+                                <div class="item-info">
+                                    <h5>Межзвёздный путь</h5>
+                                    <p class="item-author">Анна Воронцова</p>
+                                    <div class="item-price">1 690 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/scifi-4.jpg" alt="Роман 'Цифровой рассвет'">
+                                <div class="item-info">
+                                    <h5>Цифровой рассвет</h5>
+                                    <p class="item-author">Максим Петров</p>
+                                    <div class="item-price">1 750 ₽</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 5: Классика -->
+                    <div class="carousel-slide">
+                        <h4 class="category-title">Классика</h4>
+                        <div class="category-grid">
+                            <div class="catalog-item">
+                                <img src="/img/classic-1.jpg" alt="Роман 'Преступление и наказание'">
+                                <div class="item-info">
+                                    <h5>Преступление и наказание</h5>
+                                    <p class="item-author">Ф.М. Достоевский</p>
+                                    <div class="item-price">1 200 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/classic-2.jpg" alt="Роман 'Война и мир'">
+                                <div class="item-info">
+                                    <h5>Война и мир</h5>
+                                    <p class="item-author">Л.Н. Толстой</p>
+                                    <div class="item-price">1 850 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/classic-3.jpg" alt="Роман 'Мастер и Маргарита'">
+                                <div class="item-info">
+                                    <h5>Мастер и Маргарита</h5>
+                                    <p class="item-author">М.А. Булгаков</p>
+                                    <div class="item-price">1 100 ₽</div>
+                                </div>
+                            </div>
+                            <div class="catalog-item">
+                                <img src="/img/classic-4.jpg" alt="Роман 'Анна Каренина'">
+                                <div class="item-info">
+                                    <h5>Анна Каренина</h5>
+                                    <p class="item-author">Л.Н. Толстой</p>
+                                    <div class="item-price">1 450 ₽</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" aria-label="Следующий слайд">→</button>
+            </div>
+
+            <!-- Индикаторы слайдов -->
+            <div class="carousel-dots">
+                <button class="dot active" data-slide="0"></button>
+                <button class="dot" data-slide="1"></button>
+                <button class="dot" data-slide="2"></button>
+                <button class="dot" data-slide="3"></button>
+                <button class="dot" data-slide="4"></button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>«Voice a Generation» — место, где сходятся эпохи и рождаются новые истории</p>
+            <div class="footer-links">
+                <a href="/delivery.html">Доставка и оплата</a>
+                <a href="/return.html">Возврат и обмен</a>
+                <a href="/privacy.html">Политика конфиденциальности</a>
+                <a href="/contacts.html">Контакты</a>
+                <a href="/vacancies.html">Вакансии</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Voice a Generation. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

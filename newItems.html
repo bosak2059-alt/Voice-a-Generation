@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новые товары - Voice a Generation</title>
+    <link rel="stylesheet" href="/style/style_newItems.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .cart-icon {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            color: #ffffff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-left: 20px;
+        }
+        
+        .cart-icon:hover {
+            color: #007bff;
+            transform: scale(1.1);
+        }
+        
+        .cart-icon i {
+            font-size: 24px;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: #ff4444;
+            color: white;
+            font-size: 12px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        
+        header nav {
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="/index.html">
+                <h1>
+                    <span>V</span><span>o</span><span>i</span><span>c</span><span>e</span>
+                    <span>a</span>
+                    <span>G</span><span>e</span><span>n</span><span>e</span><span>r</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span>
+                </h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/aboutAS.html">О нас</a></li>
+                    <li><a href="/newItems.html">Новые товары</a></li>
+                    <li><a href="/classikPlus.html">Классика+</a></li>
+                    <li><a href="/events.html">События</a></li>
+                </ul>
+            </nav>
+            <a href="/cart.html" class="cart-icon" title="Корзина">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Заголовок секции -->
+        <section class="new-arrivals">
+            <h2>Новинки 2026</h2>
+            <p class="intro-text">Свежие поступления книг, которые уже вызывают восторг у читателей и критиков. Откройте
+                для себя новые голоса и актуальные истории, которые определяют литературную повестку этого года.</p>
+
+            <!-- Фильтры -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="fiction">Художественная</button>
+                <button class="filter-btn" data-filter="nonfiction">Нон-фикшн</button>
+                <button class="filter-btn" data-filter="poetry">Поэзия</button>
+                <button class="filter-btn" data-filter="scifi">Фантастика</button>
+            </div>
+
+            <!-- Сетка товаров -->
+            <div class="products-grid">
+                <!-- Карточка 1 -->
+                <div class="product-card" data-category="fiction">
+                    <div class="product-badge">Новинка</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544942590-74c2ad1d2a1b?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Эхо тишины'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Эхо тишины</h3>
+                        <p class="product-author">Александра Волкова</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(24)</span>
+                        </div>
+                        <p class="product-description">Роман о поиске себя в мире, где каждый звук имеет значение.
+                            История, которая заставит вас прислушаться к тишине внутри.</p>
+                        <div class="product-price">
+                            <span class="price-current">1 490 ₽</span>
+                            <span class="price-old">1 890 ₽</span>
+                            <span class="discount-badge">-21%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="product-card" data-category="nonfiction">
+                    <div class="product-badge special">Бестселлер</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Цифровая эмпатия'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Цифровая эмпатия</h3>
+                        <p class="product-author">Марк Рейнольдс</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(47)</span>
+                        </div>
+                        <p class="product-description">Как сохранить человечность в эпоху искусственного интеллекта.
+                            Практическое руководство по осознанному существованию в цифровом мире.</p>
+                        <div class="product-price">
+                            <span class="price-current">1 750 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="product-card" data-category="poetry">
+                    <div class="product-badge">Новинка</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Город в каплях дождя'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Город в каплях дождя</h3>
+                        <p class="product-author">Елена Соколова</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(18)</span>
+                        </div>
+                        <p class="product-description">Сборник стихов о мегаполисе, одиночестве и поиске красоты в
+                            повседневности. Поэзия, которая резонирует с ритмом современной жизни.</p>
+                        <div class="product-price">
+                            <span class="price-current">950 ₽</span>
+                            <span class="price-old">1 200 ₽</span>
+                            <span class="discount-badge">-21%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="product-card" data-category="scifi">
+                    <div class="product-badge">Премьера</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541963463532-d68292c3da92?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Квантовый сад'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Квантовый сад</h3>
+                        <p class="product-author">Дмитрий Корнеев</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(31)</span>
+                        </div>
+                        <p class="product-description">Фантастический роман о мире, где реальность формируется
+                            коллективным сознанием. Что произойдет, когда границы между мечтой и реальностью сотрутся?
+                        </p>
+                        <div class="product-price">
+                            <span class="price-current">1 890 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="product-card" data-category="fiction">
+                    <div class="product-badge">Новинка</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Тени прошлого'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Тени прошлого</h3>
+                        <p class="product-author">Анна Морозова</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(15)</span>
+                        </div>
+                        <p class="product-description">Исторический роман о любви и предательстве в послевоенной Москве.
+                            История, которая покажет, что прошлое всегда находит способ вернуться.</p>
+                        <div class="product-price">
+                            <span class="price-current">1 590 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="product-card" data-category="nonfiction">
+                    <div class="product-badge special">Хит продаж</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544947597-a248f28c957b?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Экология мышления'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Экология мышления</h3>
+                        <p class="product-author">Виктория Петрова</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(52)</span>
+                        </div>
+                        <p class="product-description">Как избавиться от информационного шума и научиться думать ясно.
+                            Практические техники для улучшения концентрации и критического мышления.</p>
+                        <div class="product-price">
+                            <span class="price-current">1 650 ₽</span>
+                            <span class="price-old">2 100 ₽</span>
+                            <span class="discount-badge">-21%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 7 -->
+                <div class="product-card" data-category="scifi">
+                    <div class="product-badge">Новинка</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544942592-2f3c588c3b4f?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Последний код'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Последний код</h3>
+                        <p class="product-author">Артем Соколов</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(28)</span>
+                        </div>
+                        <p class="product-description">Киберпанк-триллер о хакере, который обнаруживает тайный код,
+                            способный изменить будущее человечества. Погоня за истиной в мире цифровых теней.</p>
+                        <div class="product-price">
+                            <span class="price-current">1 790 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 8 -->
+                <div class="product-card" data-category="poetry">
+                    <div class="product-badge">Премьера</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544942594-2b5e8d4a5f1c?w=300&h=450&fit=crop"
+                            alt="Обложка книги 'Ритмы сердца'">
+                        <div class="product-overlay">
+                            <button class="btn-add-to-cart">В корзину</button>
+                            <button class="btn-wishlist">♡</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ритмы сердца</h3>
+                        <p class="product-author">Иван Петров</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(12)</span>
+                        </div>
+                        <p class="product-description">Лирический сборник о любви, утрате и надежде. Стихи, которые
+                            говорят о самом сокровенном языком, понятным каждому сердцу.</p>
+                        <div class="product-price">
+                            <span class="price-current">890 ₽</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Пагинация -->
+            <div class="pagination">
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <button class="pagination-btn next">→</button>
+            </div>
+        </section>
+
+        <!-- Рекомендации -->
+        <section class="recommendations">
+            <h2>Вам также могут понравиться</h2>
+            <div class="recommendations-grid">
+                <div class="recommendation-card">
+                    <img src="https://images.unsplash.com/photo-1544942590-74c2ad1d2a1b?w=200&h=300&fit=crop"
+                        alt="Рекомендуемая книга">
+                    <div class="recommendation-info">
+                        <h4>Созвездие надежд</h4>
+                        <p class="recommendation-author">Мария Иванова</p>
+                        <span class="recommendation-price">1 290 ₽</span>
+                    </div>
+                </div>
+                <div class="recommendation-card">
+                    <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=200&h=300&fit=crop"
+                        alt="Рекомендуемая книга">
+                    <div class="recommendation-info">
+                        <h4>Пределы реальности</h4>
+                        <p class="recommendation-author">Алексей Смирнов</p>
+                        <span class="recommendation-price">1 550 ₽</span>
+                    </div>
+                </div>
+                <div class="recommendation-card">
+                    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=200&h=300&fit=crop"
+                        alt="Рекомендуемая книга">
+                    <div class="recommendation-info">
+                        <h4>Свет в конце тоннеля</h4>
+                        <p class="recommendation-author">Екатерина Козлова</p>
+                        <span class="recommendation-price">1 150 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>«Voice a Generation» — место, где сходятся эпохи и рождаются новые истории</p>
+            <div class="footer-links">
+                <a href="/delivery.html">Доставка и оплата</a>
+                <a href="/return.html">Возврат и обмен</a>
+                <a href="/privacy.html">Политика конфиденциальности</a>
+                <a href="/contacts.html">Контакты</a>
+                <a href="/vacancies.html">Вакансии</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Voice a Generation. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/newItems.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Классика+ - Voice a Generation</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="/style/style_classikPlus.css">
+    <style>
+        .cart-icon {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            color: #333;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-left: 20px;
+        }
+
+        .cart-icon:hover {
+            color: #007bff;
+            transform: scale(1.1);
+        }
+
+        .cart-icon i {
+            font-size: 24px;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: #ff4444;
+            color: white;
+            font-size: 12px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        header nav {
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="/index.html">
+                <h1>
+                    <span>V</span><span>o</span><span>i</span><span>c</span><span>e</span>
+                    <span>a</span>
+                    <span>G</span><span>e</span><span>n</span><span>e</span><span>r</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span>
+                </h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/aboutAS.html">О нас</a></li>
+                    <li><a href="/newItems.html">Новые товары</a></li>
+                    <li><a href="/classikPlus.html">Классика+</a></li>
+                    <li><a href="/events.html">События</a></li>
+                </ul>
+            </nav>
+            <a href="/cart.html" class="cart-icon" title="Корзина">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Введение -->
+        <section class="intro-section">
+            <h2>Классика+</h2>
+            <div class="intro-content">
+                <p class="intro-lead">
+                    Классика — это не музейные экспонаты, а живые тексты, которые продолжают говорить с нами.
+                    В проекте «Классика+» мы предлагаем взглянуть на великие произведения сквозь призму современности.
+                </p>
+                <p>
+                    Что если «Преступление и наказание» перенести в эпоху цифрового надзора?
+                    Как бы Анна Каренина жила в мире социальных сетей?
+                    Что бы сказали герои Достоевского о современных технологиях и этике искусственного интеллекта?
+                </p>
+                <p>
+                    Мы собрали книги, в которых классические сюжеты обретают новое дыхание.
+                    Авторы нового поколения смело переосмысливают вечные темы,
+                    наполняя их актуальными смыслами и современными образами.
+                    Это не просто адаптации — это диалог между эпохами.
+                </p>
+            </div>
+        </section>
+
+        <!-- Философия -->
+        <section class="philosophy-section">
+            <div class="philosophy-card">
+                <h3>Философия проекта</h3>
+                <p>
+                    Мы верим, что великая литература не знает границ времени.
+                    Каждое поколение имеет право переосмыслить классику,
+                    найти в ней отражение своих страхов, надежд и вопросов.
+                </p>
+                <p>
+                    «Классика+» — это пространство для смелых экспериментов,
+                    где уважение к оригиналу сочетается с творческой свободой.
+                    Здесь классические сюжеты встречаются с современными реалиями,
+                    создавая нечто совершенно новое и в то же время знакомое.
+                </p>
+                <div class="quote-box">
+                    <blockquote>
+                        «Классика — это книга, которая никогда не закончится тем, что говорит»
+                    </blockquote>
+                    <cite>— Итало Кальвино</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- Категории переосмысления -->
+        <section class="categories-section">
+            <h3>Как мы переосмысливаем классику</h3>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">🎭</div>
+                    <h4>Современный сеттинг</h4>
+                    <p>Классические сюжеты в современном мире: герои Достоевского в цифровую эпоху, Толстой о соцсетях,
+                        Чехов о мегаполисе.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🔄</div>
+                    <h4>Смена перспективы</h4>
+                    <p>Истории, рассмотренные с точки зрения второстепенных персонажей. Что если «Анна Каренина» с точки
+                        зрения Вронского?</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🔮</div>
+                    <h4>Альтернативные финалы</h4>
+                    <p>Что если бы Родион Раскольников не сдался? Как бы сложилась судьба Наташи Ростовой при других
+                        обстоятельствах?</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h4>Жанровые трансформации</h4>
+                    <p>Классика в жанре фантастики, детектива, триллера. «Мастер и Маргарита» как киберпанк, «Война и
+                        мир» как альтернативная история.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">💬</div>
+                    <h4>Диалог эпох</h4>
+                    <p>Современные авторы отвечают на вопросы, поставленные классиками. Что бы сказали Пушкин и Гоголь о
+                        нашем времени?</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🌍</div>
+                    <h4>Культурные ремиксы</h4>
+                    <p>Классические сюжеты в контексте других культур и традиций. Русская классика глазами авторов со
+                        всего мира.</p>
+                </div>
+
+                <!-- Новый элемент 1 -->
+                <div class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <h4>Интерактивные форматы</h4>
+                    <p>Классика в формате интерактивных книг, где читатель влияет на развитие сюжета. Выборы, которые
+                        меняют судьбу героев.</p>
+                </div>
+
+                <!-- Новый элемент 2 -->
+                <div class="category-card">
+                    <div class="category-icon">🧠</div>
+                    <h4>Междисциплинарные подходы</h4>
+                    <p>Классика через призму психологии, философии, социологии. Глубокий анализ мотивов героев и
+                        социальных контекстов.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Популярные книги -->
+        <section class="books-section">
+            <h3>Популярные переосмысления</h3>
+
+            <div class="books-comparison">
+                <!-- Книга 1 -->
+                <div class="book-comparison-card">
+                    <div class="original-book">
+                        <img src="/img/orig.png" alt="Преступление и наказание - оригинал">
+                        <div class="book-label">Оригинал</div>
+                        <h5>Преступление и наказание</h5>
+                        <p class="book-author">Ф.М. Достоевский</p>
+                        <p class="book-year">1866</p>
+                    </div>
+                    <div class="modern-book">
+                        <img src="/img/modern-crime.jpg" alt="Цифровое наказание - современная версия">
+                        <div class="book-label modern">Современная версия</div>
+                        <h5>Цифровое наказание</h5>
+                        <p class="book-author">Алексей Воронин</p>
+                        <p class="book-year">2025</p>
+                        <div class="book-price">1 890 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Книга 2 -->
+                <div class="book-comparison-card">
+                    <div class="original-book">
+                        <img src="/img/classic-anna.jpg" alt="Анна Каренина - оригинал">
+                        <div class="book-label">Оригинал</div>
+                        <h5>Анна Каренина</h5>
+                        <p class="book-author">Л.Н. Толстой</p>
+                        <p class="book-year">1877</p>
+                    </div>
+                    <div class="modern-book">
+                        <img src="/img/modern-anna.jpg" alt="Анна в инстаграме - современная версия">
+                        <div class="book-label modern">Современная версия</div>
+                        <h5>Анна в инстаграме</h5>
+                        <p class="book-author">Елена Соколова</p>
+                        <p class="book-year">2024</p>
+                        <div class="book-price">1 650 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Книга 3 -->
+                <div class="book-comparison-card">
+                    <div class="original-book">
+                        <img src="/img/classic-master.jpg" alt="Мастер и Маргарита - оригинал">
+                        <div class="book-label">Оригинал</div>
+                        <h5>Мастер и Маргарита</h5>
+                        <p class="book-author">М.А. Булгаков</p>
+                        <p class="book-year">1967</p>
+                    </div>
+                    <div class="modern-book">
+                        <img src="/img/modern-master.jpg" alt="Мастер и ИИ - современная версия">
+                        <div class="book-label modern">Современная версия</div>
+                        <h5>Мастер и ИИ</h5>
+                        <p class="book-author">Дмитрий Корнеев</p>
+                        <p class="book-year">2025</p>
+                        <div class="book-price">1 950 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Книга 4 -->
+                <div class="book-comparison-card">
+                    <div class="original-book">
+                        <img src="/img/classic-cherry.jpg" alt="Вишнёвый сад - оригинал">
+                        <div class="book-label">Оригинал</div>
+                        <h5>Вишнёвый сад</h5>
+                        <p class="book-author">А.П. Чехов</p>
+                        <p class="book-year">1904</p>
+                    </div>
+                    <div class="modern-book">
+                        <img src="/img/modern-cherry.jpg" alt="Дигитальный сад - современная версия">
+                        <div class="book-label modern">Современная версия</div>
+                        <h5>Дигитальный сад</h5>
+                        <p class="book-author">Мария Иванова</p>
+                        <p class="book-year">2024</p>
+                        <div class="book-price">1 590 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section class="reviews-section">
+            <h3>Что говорят читатели</h3>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-rating">★★★★★</div>
+                    <blockquote>
+                        «Невероятно! Я перечитал "Преступление и наказание" после "Цифрового наказания" и увидел
+                        совершенно новые грани в оригинале. Это не замена классике, а диалог с ней.»
+                    </blockquote>
+                    <div class="review-author">— Алексей, 28 лет</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">★★★★★</div>
+                    <blockquote>
+                        «"Анна в инстаграме" заставила меня задуматься о том, как социальные сети влияют на наши
+                        отношения. Толстой был бы в ужасе... или в восторге?»
+                    </blockquote>
+                    <div class="review-author">— Екатерина, 32 года</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">★★★★☆</div>
+                    <blockquote>
+                        «Сначала скептически относился к идее, но "Мастер и ИИ" оказался потрясающим. Булгаков
+                        предвосхитил многие вопросы, которые мы задаём сегодня о технологиях и свободе.»
+                    </blockquote>
+                    <div class="review-author">— Дмитрий, 35 лет</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Призыв к действию -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h3>Готовы открыть классику заново?</h3>
+                <p>Подпишитесь на нашу рассылку и получайте уведомления о новых переосмыслениях классических
+                    произведений</p>
+                <form class="subscription-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit">Подписаться</button>
+                </form>
+                <p class="small-text">Мы не спамим. Только эксклюзивный контент о литературе.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>«Voice a Generation» — место, где сходятся эпохи и рождаются новые истории</p>
+            <div class="footer-links">
+                <a href="/delivery.html">Доставка и оплата</a>
+                <a href="/return.html">Возврат и обмен</a>
+                <a href="/privacy.html">Политика конфиденциальности</a>
+                <a href="/contacts.html">Контакты</a>
+                <a href="/vacancies.html">Вакансии</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Voice a Generation. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/classikPlus.js"></script>
+</body>
+
+</html>

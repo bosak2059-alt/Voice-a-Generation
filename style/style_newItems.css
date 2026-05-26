@@ -1,0 +1,777 @@
+/* Базовый сброс и настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #1A237E;
+    --secondary-blue: #0D1B2A;
+    --accent-pink: #FF4081;
+    --accent-lime: #00E676;
+    --light-bg: #F5F5F5;
+    --dark-text: #000000;
+    --card-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+    --card-hover-shadow: 0 14px 35px rgba(26, 35, 126, 0.28);
+    --transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    color: var(--dark-text);
+    background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+    font-size: 18px;
+    overflow-x: hidden;
+}
+
+/* Шапка и навигация */
+header {
+    background: linear-gradient(90deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+    box-shadow: 0 4px 15px rgba(26, 35, 126, 0.35);
+    padding: 24px 150px;
+    text-align: center;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+header h1:hover {
+    transform: scale(1.02);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    list-style: none !important;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    list-style: none !important;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.15rem;
+    transition: var(--transition);
+    display: block;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+}
+
+nav a:hover, nav a:focus {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+nav a:active {
+    transform: translateY(0);
+}
+
+
+
+/*===============Изменения в header================*/
+/* Улучшенный стиль для ссылки-заголовка */
+header a {
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    padding: 10px 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header a:hover {
+    transform: translateY(-3px) scale(1.03);
+}
+
+header a:active {
+    transform: translateY(0) scale(1);
+}
+
+header a h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, var(--accent-lime), #ffffff, var(--accent-pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+/* Декоративная линия под заголовком */
+header a h1::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent-pink), var(--accent-lime));
+    border-radius: 2px;
+    opacity: 0.8;
+    transition: width 0.4s ease;
+}
+
+header a:hover h1::after {
+    width: 100%;
+    opacity: 1;
+}
+
+/* Анимация букв при наведении */
+header a h1 span {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+header a:hover h1 span {
+    transform: translateY(-3px);
+    color: var(--accent-lime);
+}
+
+header a:hover h1 span:nth-child(odd) {
+    color: var(--accent-pink);
+}
+
+/* Эффект свечения при фокусе */
+header a:focus {
+    outline: none;
+    box-shadow: 0 0 20px rgba(255, 64, 129, 0.6), 0 0 40px rgba(0, 230, 118, 0.4);
+}
+
+/* Анимация пульсации */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(255, 64, 129, 0.4), 0 0 30px rgba(0, 230, 118, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(255, 64, 129, 0.6), 0 0 50px rgba(0, 230, 118, 0.5);
+    }
+}
+
+header a:focus {
+    animation: pulse 1.5s infinite;
+}
+
+/* Адаптивность для заголовка */
+@media (max-width: 768px) {
+    header a h1 {
+        font-size: 2.2rem;
+        letter-spacing: -0.5px;
+    }
+    
+    header a {
+        padding: 8px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    header a h1 {
+        font-size: 1.8rem;
+        letter-spacing: 0;
+    }
+    
+    header a h1::after {
+        width: 70%;
+        height: 2px;
+    }
+}
+/*===============Изменения в header================*/
+
+/* Основной контент */
+main {
+    max-width: 1500px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Секция новых поступлений */
+.new-arrivals {
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--primary-blue);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 0.8rem;
+    line-height: 1.3;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(to right, var(--accent-pink), var(--accent-lime));
+    border-radius: 2px;
+}
+
+.intro-text {
+    max-width: 900px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.35rem;
+    color: var(--dark-text);
+    line-height: 1.8;
+    text-align: center;
+    opacity: 0.9;
+}
+
+/* Фильтры */
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+    padding: 0.8rem 1.8rem;
+    background: white;
+    border: 2px solid var(--primary-blue);
+    color: var(--primary-blue);
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'Inter', sans-serif;
+}
+
+.filter-btn:hover {
+    background: var(--primary-blue);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(26, 35, 126, 0.3);
+}
+
+.filter-btn.active {
+    background: linear-gradient(90deg, var(--accent-pink), var(--accent-lime));
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 6px 20px rgba(255, 64, 129, 0.4);
+}
+
+/* Сетка товаров */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+/* Карточка товара */
+.product-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: var(--card-hover-shadow);
+    z-index: 10;
+}
+
+/* Бейдж товара */
+.product-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: linear-gradient(135deg, var(--accent-pink), #FF80AB);
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.4rem 0.9rem;
+    border-radius: 25px;
+    z-index: 5;
+    box-shadow: 0 4px 12px rgba(255, 64, 129, 0.4);
+}
+
+.product-badge.special {
+    background: linear-gradient(135deg, var(--accent-lime), #64FFDA);
+    box-shadow: 0 4px 12px rgba(0, 230, 118, 0.4);
+}
+
+/* Изображение товара */
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #f5f7fa, #e4e7f4);
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+    display: block;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+/* Оверлей на изображении */
+.product-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    opacity: 0;
+    transition: var(--transition);
+    z-index: 2;
+}
+
+.product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+.btn-add-to-cart, .btn-wishlist {
+    background: white;
+    color: var(--primary-blue);
+    border: none;
+    padding: 0.9rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'Inter', sans-serif;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-add-to-cart:hover {
+    background: var(--accent-lime);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 230, 118, 0.5);
+}
+
+.btn-wishlist {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.btn-wishlist:hover {
+    background: var(--accent-pink);
+    color: white;
+    transform: scale(1.2);
+    box-shadow: 0 6px 20px rgba(255, 64, 129, 0.5);
+}
+
+/* Информация о товаре */
+.product-info {
+    padding: 1.8rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+    min-height: 2.6rem;
+}
+
+.product-author {
+    font-size: 1.25rem;
+    color: var(--accent-pink);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Рейтинг */
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.stars {
+    color: #FFC107;
+    font-size: 1.3rem;
+    letter-spacing: -2px;
+}
+
+.rating-count {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* Описание товара */
+.product-description {
+    font-size: 1.15rem;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+/* Цена */
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: auto;
+}
+
+.price-current {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.price-old {
+    font-size: 1.3rem;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.discount-badge {
+    background: linear-gradient(135deg, #FF4081, #FF80AB);
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Пагинация */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: 3rem;
+}
+
+.pagination-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid var(--primary-blue);
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'Inter', sans-serif;
+}
+
+.pagination-btn:hover {
+    background: var(--primary-blue);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.pagination-btn.active {
+    background: linear-gradient(135deg, var(--accent-pink), var(--accent-lime));
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 6px 15px rgba(255, 64, 129, 0.4);
+}
+
+.pagination-btn.next {
+    width: 55px;
+    border-radius: 25px;
+    padding: 0 15px;
+}
+
+/* Секция рекомендаций */
+.recommendations {
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 3px solid rgba(26, 35, 126, 0.1);
+}
+
+.recommendations h2 {
+    font-size: 2.4rem;
+    margin-bottom: 2.5rem;
+}
+
+.recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.recommendation-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: white;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+}
+
+.recommendation-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.recommendation-card img {
+    width: 100%;
+    max-width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1.2rem;
+    transition: var(--transition);
+}
+
+.recommendation-card:hover img {
+    transform: scale(1.05);
+}
+
+.recommendation-info h4 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 0.5rem;
+}
+
+.recommendation-author {
+    font-size: 1.15rem;
+    color: var(--accent-pink);
+    margin-bottom: 0.8rem;
+}
+
+.recommendation-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+/* Подвал */
+footer {
+    background: linear-gradient(120deg, #0D1B2A 0%, var(--primary-blue) 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    margin-top: 4rem;
+    font-size: 1.15rem;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+footer a {
+    color: var(--accent-lime);
+    text-decoration: none;
+    transition: var(--transition);
+    font-weight: 500;
+    padding: 0.3rem 0.5rem;
+    border-radius: 4px;
+}
+
+footer a:hover, footer a:focus {
+    color: var(--accent-pink);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.copyright {
+    margin-top: 1.2rem;
+    color: #B0BEC5;
+    font-size: 1rem;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+    
+    h2 {
+        font-size: 2.5rem;
+    }
+    
+    .intro-text {
+        font-size: 1.25rem;
+    }
+    
+    .recommendations-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.7rem;
+    }
+    
+    nav a {
+        width: 100%;
+        max-width: 300px;
+        padding: 0.9rem;
+        font-size: 1.2rem;
+    }
+    
+    .filters {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    h2 {
+        font-size: 2.2rem;
+    }
+    
+    .intro-text {
+        font-size: 1.15rem;
+        padding: 0 1rem;
+    }
+    
+    .product-image {
+        height: 350px;
+    }
+    
+    .product-title {
+        font-size: 1.45rem;
+        min-height: auto;
+    }
+    
+    .product-author {
+        font-size: 1.15rem;
+    }
+    
+    .price-current {
+        font-size: 1.5rem;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .recommendations-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    body {
+        font-size: 17px;
+        padding: 0 1rem;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    main {
+        margin: 1.5rem auto;
+    }
+}
+
+/* Доступность */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* Фокус для клавиатуры */
+a:focus, button:focus {
+    outline: 3px solid var(--accent-lime);
+    outline-offset: 2px;
+    border-radius: 4px;
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — Voice a Generation</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/style_ALFA/styleAlfa_5.css">
+    <link rel="stylesheet" href="/style_ALFA/cart.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="/index.html">
+                <h1>
+                    <span>V</span><span>o</span><span>i</span><span>c</span><span>e</span>
+                    <span>a</span>
+                    <span>G</span><span>e</span><span>n</span><span>e</span><span>r</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span>
+                </h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/aboutAS.html">О нас</a></li>
+                    <li><a href="/newItems.html">Новые товары</a></li>
+                    <li><a href="/classikPlus.html">Классика+</a></li>
+                    <li><a href="/events.html">События</a></li>
+                </ul>
+            </nav>
+            <a href="/cart.html" class="cart-icon" title="Корзина">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">3</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Пустая корзина (скрыта по умолчанию) -->
+        <div class="empty-cart" id="emptyCart" style="display: none;">
+            <i class="fas fa-shopping-cart"></i>
+            <h2>Ваша корзина пуста</h2>
+            <p>Добавьте книги, чтобы начать покупки</p>
+            <a href="/index.html" class="continue-shopping">Продолжить покупки</a>
+        </div>
+
+        <!-- Корзина с товарами -->
+        <div class="cart-container" id="cartContainer">
+            <div class="cart-items">
+                <div class="cart-header">
+                    <h2>Корзина</h2>
+                    <div class="item-count" id="itemCount">3 товара</div>
+                </div>
+
+                <!-- Товар 1 -->
+                <div class="cart-item" data-id="1">
+                    <img src="/img/934762835.png" alt="Девятый" class="cart-item-img">
+                    <div class="cart-item-info">
+                        <h3>Девятый</h3>
+                        <div class="cart-item-author">Сергей Лукьяненко</div>
+                        <div class="cart-item-price">1 590 ₽</div>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn decrease" data-id="1">-</button>
+                            <span class="quantity-display" id="qty-1">1</span>
+                            <button class="quantity-btn increase" data-id="1">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item" data-id="1">
+                        <i class="fas fa-trash"></i> Удалить
+                    </button>
+                </div>
+
+                <!-- Товар 2 -->
+                <div class="cart-item" data-id="2">
+                    <img src="/img/kelebegin-tiranligi-65d899551795f.jpg" alt="Тирания бабочки" class="cart-item-img">
+                    <div class="cart-item-info">
+                        <h3>Тирания бабочки</h3>
+                        <div class="cart-item-author">Франк Шетцинг</div>
+                        <div class="cart-item-price">1 750 ₽</div>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn decrease" data-id="2">-</button>
+                            <span class="quantity-display" id="qty-2">2</span>
+                            <button class="quantity-btn increase" data-id="2">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item" data-id="2">
+                        <i class="fas fa-trash"></i> Удалить
+                    </button>
+                </div>
+
+                <!-- Товар 3 -->
+                <div class="cart-item" data-id="3">
+                    <img src="/img/prostranstvo-kniga-7-vosstanie-persepolisa-600x600.jpg" alt="Пространство. Книга 7" class="cart-item-img">
+                    <div class="cart-item-info">
+                        <h3>Пространство. Книга 7</h3>
+                        <div class="cart-item-author">Джеймс С. А. Кори</div>
+                        <div class="cart-item-price">1 450 ₽</div>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn decrease" data-id="3">-</button>
+                            <span class="quantity-display" id="qty-3">1</span>
+                            <button class="quantity-btn increase" data-id="3">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item" data-id="3">
+                        <i class="fas fa-trash"></i> Удалить
+                    </button>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <h3 class="summary-title">Итого</h3>
+                
+                <div class="summary-row">
+                    <span>Товары (5 шт.)</span>
+                    <span id="subtotal">6 540 ₽</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка</span>
+                    <span>Бесплатно</span>
+                </div>
+                <div class="summary-row">
+                    <span>Скидка</span>
+                    <span id="discount">- 300 ₽</span>
+                </div>
+                
+                <div class="summary-row total">
+                    <span>Итого</span>
+                    <span id="total">6 240 ₽</span>
+                </div>
+
+                <div class="promo-code">
+                    <label for="promoInput">Промокод</label>
+                    <div class="promo-input-group">
+                        <input type="text" id="promoInput" class="promo-input" placeholder="Введите промокод">
+                        <button class="promo-btn" id="applyPromo">Применить</button>
+                    </div>
+                </div>
+
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>«Voice a Generation» — место, где сходятся эпохи и рождаются новые истории</p>
+            <div class="footer-links">
+                <a href="/delivery.html">Доставка и оплата</a>
+                <a href="/return.html">Возврат и обмен</a>
+                <a href="/privacy.html">Политика конфиденциальности</a>
+                <a href="/contacts.html">Контакты</a>
+                <a href="/vacancies.html">Вакансии</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Voice a Generation. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/cart.js"></script>
+</body>
+
+</html>
